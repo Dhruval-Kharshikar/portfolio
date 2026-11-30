@@ -7,6 +7,9 @@ import teamwork from '../assets/teamwork.png'
 import dbms from '../assets/dbms.png'
 import comm from '../assets/comm.png'
 import critical from '../assets/critical.png'
+import nodeJS from '../assets/nodeJS.png'
+import react from '../assets/react.png'
+import expressJS from '../assets/expressJS.png'
 
 
 const skillGroups = [
@@ -15,11 +18,11 @@ const skillGroups = [
     title: 'Programming',
     subtitle: 'Core languages',
     skills: [
-      { name: 'Python', level: 'Problem solving & scripting', symbol: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/500px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail' },
+      { name: 'Python', level: 'Problem solving', symbol: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/500px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail' },
 
       { name: 'Java', level: 'OOP & DSA practice', symbol: 'https://icon.icepanel.io/Technology/svg/Java.svg' },
 
-      { name: 'JavaScript', level: 'Interactive web experiences', symbol: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/960px-Unofficial_JavaScript_logo_2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail' },
+      { name: 'JavaScript', level: 'Dynamic UI & logic', symbol: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/960px-Unofficial_JavaScript_logo_2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail' },
 
       
     ]
@@ -40,11 +43,11 @@ const skillGroups = [
       
       { name: 'Figma', level: 'Interface ideation', symbol: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Figma-logo.svg/960px-Figma-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail' },
 
-      {name : 'DBMS', level : 'Database Management with SQL and MongoDB', symbol : dbms},
+      {name : 'DBMS', level : 'Database Management', symbol : dbms},
 
-      {name : 'NodeJS', level : 'Framework of javascript for DOM'},
-      {name : 'React', level : 'Frontend Framework for web development'},
-      {name : 'Express', level : 'Framework for backend and db connectivtiy '},
+      {name : 'NodeJS', level : 'Server-side JS runtime', symbol : nodeJS},
+      {name : 'React', level : 'Frontend UI framework', symbol : react},
+      {name : 'ExpressJS', level : 'Backend web framework', symbol  : expressJS},
 
     ]
   },
