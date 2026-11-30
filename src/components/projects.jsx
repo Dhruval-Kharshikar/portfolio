@@ -22,35 +22,40 @@ function Projects( {value, opv, setflag}) {
       img : pr1,
       name : 'QuickScorer App',
       description : 'I made this app using Node JS and react from which user can login and access data from the database of MongoDB.',
-      stack : 'React, Node JS, Express JS, MongoDB',
+      stack : ['React', 'Node JS', 'Express JS', 'MongoDB'],
+      git : 'https://github.com/Dhruval-Kharshikar/Quickscore',
       link : 'https://quickscore-web.netlify.app/'
     },
     {
       img : pr3,
       name : 'Event Hoster',
       description : 'EventHoster helps user to find the nearby events organised in their city and also lets organisers host their event',
-      stack : 'html, css, javaScript, NodeJS, ExpressJS, MongoDB',
+      stack : ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
+      git : 'https://github.com/Dhruval-Kharshikar/event-hoster',
       link : 'https://event-hoster.netlify.app/'
     },
     {
       img : pr2,
       name : 'Notes Tracker app',
       description : 'A website for organising notes with CRUD operations',
-      stack : 'html, css, javaScript',
+      stack : ['HTML', 'CSS', 'JavaScript'],
+      git : 'https://github.com/Dhruval-Kharshikar/marquueprojects/tree/main/Batch-8-49/todo-list',
       link : 'https://notes-tracker-project.netlify.app/'
     },
     {
       img : pr5,
       name : 'BookMyShow Clone',
       description : 'BookMyShow Clone created using only HTML and CSS clearifying my concepts about basic CSS and flexbox',
-      stack : 'html, css',
+      stack : ['HTML', 'CSS'],
+      git : 'https://github.com/Dhruval-Kharshikar/marquueprojects/tree/main/Batch-8-49/bookmyshow',
       link : 'https://bokmyshow-web.netlify.app/'
     },
     {
       img : pr4,
       name : 'AdminLTE Dashboard',
       description : 'I made this Dashboard clone using flexbox and grid, with only css (no javaScript)',
-      stack : 'html, css',
+      stack : ['HTML', 'CSS'],
+      git : 'https://github.com/Dhruval-Kharshikar/marquueprojects/tree/main/Batch-8-49/dashboard',
       link : 'https://event-hoster.netlify.app/'
     }
   ]
@@ -76,7 +81,7 @@ function Projects( {value, opv, setflag}) {
           <div className="project-console">
 
             {projects.map((project) => (
-              <div className="project-group">
+              <div className="project-group" key={project.name}>
               <div className='project-left'>
                 <div className="project-img">
                   <img src={project.img} alt="" />
@@ -86,8 +91,18 @@ function Projects( {value, opv, setflag}) {
               <div className='project-right'>
                 <div className="project-description">{project.description}</div>
                 <div>
-                  <div className="project-stack"><span>Stack : </span>{project.stack}</div>
-                  <div className="project-link"><a href={project.link} target="_blank"> view more</a></div>
+                  <div className="project-stack">
+                    <span className="project-stack-label">Stack:</span>
+                    <div className="project-stack-tags">
+                      {project.stack.map((technology) => (
+                        <span className="project-stack-tag" key={technology}>{technology}</span>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="project-link">
+                    <a href={project.git} target="_blank"> view Code</a>
+                    <a href={project.link} target="_blank"> view Project</a>
+                    </div>
                 </div>
               </div>
             </div>
