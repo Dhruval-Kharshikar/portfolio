@@ -18,7 +18,6 @@ body {
 
 .app-main {
   position: relative;
-  z-index: 200;
   min-height: 100vh;
   isolation: isolate;
   overflow: visible;
