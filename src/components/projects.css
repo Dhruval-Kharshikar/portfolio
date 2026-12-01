@@ -3,7 +3,7 @@
     --dark-red: #350505;
     position: relative;
     min-height: 100vh;
-    width: 100vw;
+    width: 100%;
     overflow: hidden;
     z-index: 100;
     color: #fff0f0;
@@ -17,7 +17,7 @@
     z-index: 1;
     width: min(94%, 85em);
     margin: auto;
-    padding: 6em 0 12em 0;
+    padding: clamp(2.5rem, 8vw, 6em) 0 clamp(5rem, 15vw, 12em);
 }
 .pr-intro{
     max-width: 100vw;
@@ -26,7 +26,7 @@
 
 .pr-intro h1 {
     margin: 0;
-    font-size: clamp(2.8rem, 7vw, 6.5rem);
+    font-size: clamp(2rem, 7vw, 6.5rem);
     line-height: 0.95;
 }
 
@@ -39,32 +39,32 @@
     position: relative;
     z-index: 1;
     max-width: 38em;
-    margin: 2em 0 0;
+    margin: clamp(1.25rem, 4vw, 2em) 0 0;
     padding: 0;
     color: rgba(255, 240, 240, 0.75);
-    font-size: 1.05rem;
+    font-size: clamp(0.9rem, 2vw, 1.05rem);
     line-height: 1.7;
     animation: project-scan-in 0.9s 0.15s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .console-parent{
-    margin: 3em 0 0;
+    margin: clamp(2rem, 6vw, 3em) 0 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 2em;
+    padding: clamp(1rem, 3vw, 2em);
     border: 1px solid #7a1111;
     background-color: #180202;
     border-radius: 1em;
     transition: 0.4s ease all;
-    p{
-        padding: 0 0 0.5em 0;
-        font-size: 6rem;
-        font-family: sans-serif ;
-        text-shadow: 0 0 0.3em red;
-        letter-spacing: -6px;
-    }
+}
+.console-parent > p {
+    padding: 0 0 0.5em;
+    font-size: clamp(2rem, 7vw, 6rem);
+    font-family: sans-serif;
+    text-shadow: 0 0 0.3em red;
+    letter-spacing: -0.04em;
 }
 .console-parent:hover{
     border-color: var(--red);
@@ -74,7 +74,8 @@
 .project-console{
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(0.75rem, 2vw, 1.25rem);
 }
 
 .project-group{
@@ -82,11 +83,11 @@
     border: 2px solid rgb(92, 11, 11) ;
     background-color: #350505;
     border-radius: 0.5em;
-    padding: 1.5em;
-    padding-bottom: 4em;
+    padding: clamp(1rem, 2vw, 1.5em);
+    padding-bottom: 4.5em;
     display: flex;
     flex-direction: column;
-    margin: 1em;
+    margin: 0;
     transition: all 0.4s ease;
 }
 .project-group:hover{
@@ -104,7 +105,7 @@
     padding: 0.1em;
     text-align: left;
     margin: 0 0.2em;
-    font-size: 1.3rem;
+    font-size: clamp(1rem, 2vw, 1.3rem);
     font-weight: bold;
     color: #ff4f4f;
 }
@@ -118,12 +119,13 @@
     aspect-ratio: 16/9;
     overflow: hidden;
 
-    img{
-        width: 100%;
-    }
+}
+.project-img img {
+    display: block;
+    width: 100%;
 }
 .project-right{
-    margin: 0em 0.6em;
+    margin: 0 0.6em;
     display: flex;
     flex-direction: column;
     gap: 1em;
@@ -146,7 +148,7 @@
 }
 .project-stack-label{
     color: #ff7474;
-    font-size: 1rem;
+    font-size: clamp(0.85rem, 1.8vw, 1rem);
     font-weight: bold;
 }
 .project-stack-tags{
@@ -160,6 +162,7 @@
     border: 1px solid #7a1111;
     border-radius: 0.5em;
     padding: 0.5em 0.7em;
+    font-size: clamp(0.7rem, 1.5vw, 0.85rem);
     background-color: #4b0808;
     color: #ffd1d1;
     text-align: center;
@@ -171,21 +174,24 @@
     color: #fff0f0;
 }
 .project-link{
-    width: 95%;
+    left: 1em;
+    right: 1em;
     display: flex;
     justify-content: space-between;
-    a{
-        text-decoration: none;
-        color: goldenrod;
-        transition: all 0.2s ease;
-    }
-    a:hover{
-        color: yellow;
-    }
-    margin: 1em;
+    gap: 1em;
     position: absolute;
-    right: 0;
     bottom: 0;
+    margin: 0;
+    padding: 1em 0;
+}
+.project-link a{
+    color: goldenrod;
+    font-size: clamp(0.7rem, 1.5vw, 0.85rem);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.project-link a:hover{
+    color: yellow;
 }
 
 @keyframes project-scan-in {
@@ -200,8 +206,31 @@
 }
 
 @media (max-width: 700px) {
-    .pr-summary { 
-        margin-top: 4em; 
+    .project-console {
+        grid-template-columns: 1fr;
+    }
+
+    .project-stack {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-body-pr {
+        width: 92%;
+    }
+
+    .console-parent {
+        padding: 1em;
+    }
+
+    .project-group {
+        padding: 1em;
+        padding-bottom: 4.5em;
+    }
+
+    .project-right {
+        margin: 0;
     }
 }
 
