@@ -41,6 +41,7 @@
   margin: 0;
   color: rgba(244, 255, 233, 0.65);
   line-height: 1.7;
+  font-size: clamp(0.5em, 5vw, 0.75em);
 }
 
 .footer-kicker {
@@ -78,7 +79,7 @@
   background: transparent;
   color: rgba(209, 220, 199, 0.82);
   font: inherit;
-  font-size: 1rem;
+  font-size:  clamp(10px, 2vw, 0.8rem);
   transition: color 0.25s ease, text-shadow 0.25s ease;
 }
 
@@ -123,7 +124,7 @@
 
 .footer-connect a {
   color: rgba(244, 255, 233, 0.7);
-  font-size: 0.9rem;
+  font-size: clamp(10px, 2vw, 0.8rem);
   text-decoration: none;
   transition: color 0.25s ease, text-shadow 0.25s ease;
 }
@@ -146,7 +147,14 @@
 .footer-copy {
   margin: 0;
   color: rgba(244, 255, 233, 0.45);
-  font-size: 0.75rem;
+  font-size: clamp(7px, 2vw, 0.9rem);
+}
+
+@media (max-width : 730px){
+
+  .footer-intro {
+    grid-column: span 3;
+  }
 }
 
 @media (max-width: 600px) {
@@ -154,12 +162,12 @@
     padding: 2.5em 1em 1.5em;
   }
 
+  .footer-intro {
+    grid-column: span 1;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 2.5em;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
   }
 }
