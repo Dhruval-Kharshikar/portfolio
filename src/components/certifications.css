@@ -17,7 +17,7 @@
     position: relative;
     z-index: 1;
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: space-between;
     gap: 0.5em;
     padding: 0.1em 0.35em;
@@ -109,7 +109,7 @@
 }
 
 .cert-console:hover #certificate::after{
-    width: 270%;
+    width: 70vw;
 }
 
 .certificate-card-par{
@@ -265,6 +265,7 @@
 }
 
 @media (max-width: 640px) {
+
     .ct-heading {
         font-size: clamp(2rem, 9vw, 3.5rem);
     }
@@ -298,7 +299,7 @@
     }
 
     .ct-btn {
-        align-self: flex-end;
+        font-size: 0.5rem;
     }
 
     .certificate-card-par {

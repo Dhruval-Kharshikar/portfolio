@@ -207,11 +207,15 @@
     to { rotate: 360deg; }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 860px) {
     .main-body-sk { padding-top: 4em; }
     .skills-console { grid-template-columns: 1fr; }
     .skill-group.technical { grid-row: auto; }
     .sk-heading { font-size: 4.5rem; }
+}
+
+@media (max-width : 400px) {
+    .skill-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
