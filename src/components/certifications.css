@@ -3,9 +3,9 @@
     --dark-yellow: #2d2606;
     --panel: rgba(39, 34, 6, 0.9);
     min-height: 100vh;
-    width: 100vw;
+    width: 100%;
     position: relative;
-    overflow: hidden;
+    overflow-x: clip;
     z-index: 100;
     color: #fffde9;
     background:
@@ -17,14 +17,15 @@
     position: relative;
     z-index: 1;
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
+    gap: 0.5em;
     padding: 0.1em 0.35em;
     border-bottom: 1px solid rgba(255, 242, 0, 0.4);
     background: rgba(0, 0, 0, 0.82);
     color: var(--yellow);
     font-family: sans-serif;
-    font-size: clamp(4rem, 11vw, 10rem);
+    font-size: clamp(2rem, 10vw, 10rem);
     letter-spacing: -0.07em;
     text-shadow: 0 0 0.25em rgba(255, 242, 0, 0.55);
 }
@@ -36,7 +37,8 @@
     cursor: pointer;
     background: transparent;
     color: var(--yellow);
-    font: 700 0.12em monospace;
+    flex-shrink: 0;
+    font: 700 clamp(0.65rem, 1.2vw, 0.85rem) monospace;
     letter-spacing: 0.05em;
     text-transform: uppercase;
     transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
@@ -53,7 +55,7 @@
     z-index: 1;
     width: min(94%, 85em);
     margin: auto;
-    padding: 6em 0 12em;
+    padding: clamp(2.5rem, 8vw, 6em) 0 clamp(5rem, 15vw, 12em);
 }
 
 .ct-intro {
@@ -62,7 +64,7 @@
 
 .ct-intro h1 {
     margin: 0;
-    font-size: clamp(2.8rem, 7vw, 6.5rem);
+    font-size: clamp(2rem, 7vw, 6.5rem);
     line-height: 0.95;
 }
 
@@ -73,14 +75,14 @@
 
 .ct-summary {
     max-width: 38em;
-    margin: 2em 0 0;
+    margin: clamp(1.25rem, 4vw, 2em) 0 0;
     color: rgba(255, 253, 233, 0.75);
-    font-size: 1.05rem;
+    font-size: clamp(0.9rem, 2vw, 1.05rem);
     line-height: 1.7;
 }
 
 .cert-console{
-    margin-top: 5em;
+    margin-top: clamp(3rem, 8vw, 5em);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -90,7 +92,7 @@
         position: relative;
         color: yellow;
         font-family: sans-serif;
-        font-size: 4rem;
+        font-size: clamp(2rem, 6vw, 4rem);
         letter-spacing: -0.3px;
     }
     h1::after{
@@ -111,14 +113,14 @@
 }
 
 .certificate-card-par{
-    width: 90%;
+    width: 100%;
     margin-top: 1em ;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, 22em);
-    gap: 2em;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(22em, auto);
+    gap: clamp(1rem, 3vw, 2em);
     background-color: #302908;
-    padding: 2em;
+    padding: clamp(1rem, 3vw, 2em);
     border-radius: 1em;
     transition: all 0.4s ease;
 }
@@ -131,19 +133,21 @@
     border-radius: 1em;
     padding: 1em;
     transition: all 0.4s ease;
-    padding-bottom: 4em;
+    /* padding-bottom: 2em; */
 }
 .certificate-card:hover{
     box-shadow: 0 0 2em #80740498;
 }
 .child-par{
-    height: 40%;
+    min-height: 7em;
     display: flex;
     flex-direction: row-reverse;
     justify-content: space-between;
+    gap: 1em;
 }
 .child-1{
     width: auto;
+    flex-shrink: 0;
     color: #2d2606;
     font-size: 0.9rem;
     text-align: end;
@@ -152,8 +156,9 @@
 
 .child-2{
     width: 65%;
+    min-width: 0;
     .certificate-title{
-        font-size: 1.5rem;
+        font-size: clamp(1.1rem, 2vw, 1.5rem);
         color: #2d2606;
         font-weight: bold;
     }
@@ -171,18 +176,20 @@
     .skill-stack{
         width: 100%;
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.5em;
 
         .cert-skill{
             position: relative;
             display: flex;
             justify-content: center;
             align-items: center;
-            font-size: auto;
+            font-size: 0.8rem;
             padding: 0.5em;
             border: 1px solid #c0ae0c;
             background-color: #645b05;
-            margin: 0.5em 0.5em;
+            min-width: 0;
+            margin: 0;
             text-align: center;
             color: rgb(255, 255, 94);
             border-radius: 0.5em;
@@ -220,9 +227,11 @@
     margin-top: 2em;
     display: flex;
     justify-content: space-between;
+    gap: 1em;
+    flex-wrap: wrap;
 
     a{
-        font-size: 0.8rem;
+        font-size: clamp(0.7rem, 1.5vw, 0.8rem);
         color: #2d2606;
         text-decoration: none ;
         position: relative;
@@ -233,7 +242,7 @@
         content: "";
         position: absolute;
         width: 0%;
-        height: 2px;
+        height: 1.5px;
         background-color:#2d2606;
         bottom: -1px;
         left: 50%;
@@ -245,3 +254,78 @@
     }
 }
 
+@media (max-width: 900px) {
+    .main-body-ct {
+        width: min(92%, 85em);
+    }
+
+    .certificate-card-par {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .ct-heading {
+        font-size: clamp(2rem, 9vw, 3.5rem);
+    }
+
+    .main-body-ct {
+        width: min(92%, 38em);
+    }
+
+    .certificate-card-par {
+        grid-template-columns: minmax(0, 1fr);
+        grid-auto-rows: auto;
+    }
+
+    .certificate-card {
+        min-height: 19em;
+    }
+
+    .child-2 {
+        width: auto;
+        flex: 1;
+    }
+}
+
+@media (max-width: 420px) {
+    .ct-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 0.2em 0.5em 0.6em;
+        font-size: 2.25rem;
+        letter-spacing: -0.05em;
+    }
+
+    .ct-btn {
+        align-self: flex-end;
+    }
+
+    .certificate-card-par {
+        padding: 0.75em;
+    }
+
+    .certificate-card {
+        padding: 0.85em;
+        padding-bottom: 4em;
+    }
+
+    .child-par {
+        gap: 0.5em;
+    }
+
+    .child-1 {
+        max-width: 40%;
+        font-size: 0.75rem;
+    }
+
+    .child-3 .skill-stack {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 320px) {
+    .child-3 .skill-stack {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
