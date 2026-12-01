@@ -22,7 +22,7 @@ function Certifications({value, opv, setflag}) {
       date : "mar 2025",
       skills : ['HTML','Semantic tags', 'CSS', 'Flexbox', 'Grid', 'Box Model', 'Layout'],
       project : "",
-      view : ""
+      view : "https://drive.google.com/file/d/1YoXzv34VJiylM6kYn0hbbgUAyNOXz-yk/view?usp=sharing"
     },
     {
       title : "AZ-900 Microsoft Azure course",
@@ -30,7 +30,7 @@ function Certifications({value, opv, setflag}) {
       date : "apr 2025",
       skills : ['JavaScript', 'ES6+ syntax', 'DOM', 'Scripting', 'Problem solving'],
       project : "",
-      view : ""
+      view : "https://drive.google.com/file/d/1V0KJO4F272KqNBnpEtaavn1zcepH2xKN/view?usp=sharing"
     },
     {
       title : "JS Specialist",
@@ -38,7 +38,7 @@ function Certifications({value, opv, setflag}) {
       date : "may 2025",
       skills : ['JavaScript', 'ES6+ syntax', 'DOM', 'Scripting', 'Problem solving'],
       project : "",
-      view : ""
+      view : "https://drive.google.com/file/d/1A8U8WOXUnzod0euZ7SWrXRN2A-YjwKiR/view?usp=sharing"
     },
     {
       title : "Web Development Internship",
@@ -46,7 +46,7 @@ function Certifications({value, opv, setflag}) {
       date : "jul 2025 - sep 2025",
       skills : ['HTML', 'CSS', 'JavaScript', 'React', 'Node JS', 'Express JS', 'Mongo DB'],
       project : "dummy",
-      view : ""
+      view : "https://drive.google.com/file/d/1mo8raEVgylL_BLZBCkbjaryPjd1c5Lfe/view?usp=sharing"
     },
     {
       title : "Python Course Completion",
@@ -54,7 +54,7 @@ function Certifications({value, opv, setflag}) {
       date : "jan 2026",
       skills : ['Python', 'Pandas', 'Numpy', 'Data Structures', 'OOP', 'File handling', 'Problem Solving'],
       project : "",
-      view : ""
+      view : "https://drive.google.com/file/d/15S7l2-lM6EVl7D8wQVX9UCDu8jwixgpB/view?usp=sharing"
     },
     {
       title : "Computer Networks Course Completion",
@@ -62,23 +62,23 @@ function Certifications({value, opv, setflag}) {
       date : "apr 2026",
       skills : ['OSI Model', 'TCP/IP Stack', 'IP Addressing', 'Subnetting', 'Routing Protoco'],
       project : "",
-      view : ""
+      view : "https://drive.google.com/file/d/1iUadmTBuhlr1OY-1BISkrIPtCdSkTZFI/view?usp=sharing"
     },
     {
       title : "Hackathon Participation",
       org : "Parul University",
       date : "may 2026",
       skills : ['Git/GitHub', 'Presentation', 'Teamwork', 'Development', 'Ideation'],
-      project : "dummy link",
-      view : ""
+      project : "",
+      view : "https://drive.google.com/file/d/1MQxoKcDY_EigVP0edjfQRWtbx99tEKVh/view?usp=sharing"
     },
     {
       title : "Web Development Internship",
       org : "SkillOrbit",
       date : "may 2026 - jul 2026",
       skills : ['HTML', 'CSS', 'JavaScript', 'React', 'Node JS', 'Express JS', 'Mongo DB'],
-      project : "dummy link",
-      view : ""
+      project : "",
+      view : "https://drive.google.com/file/d/1Han6zNWBcS87iIvHTcUvSRxN8Asqd3_v/view?usp=sharing"
     }
   ]
 
