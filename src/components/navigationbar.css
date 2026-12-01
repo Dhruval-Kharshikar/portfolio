@@ -51,13 +51,9 @@
 @media (max-width: 420px) {
   .navigation-bar {
     align-items: flex-start;
-    /* flex-direction: column; */
     padding: 0.3em 0.2em;
     font-size: clamp(1.75rem, 8vw, 2.25rem);
     letter-spacing: -0.05em;
-  }
-
-  .navigation-title{
   }
 
   .navigation-back {
