@@ -1,11 +1,8 @@
-import React from 'react'
 import './certifications.css'
-import { useNavigate } from 'react-router-dom';
 import Footer from './footer'
+import NavigationBar from './navigationbar'
 
 function Certifications({value, opv, setflag}) {
-
-  const navigate = useNavigate()
 
   function clickf(){
     value("30em")
@@ -84,10 +81,13 @@ function Certifications({value, opv, setflag}) {
 
   return (
     <div className='cert-body'>
-      <div className='ct-heading'>
-        <span>Certifications</span>
-        <button className='ct-btn' onClick={clickf}>back to home</button>
-      </div>
+      <NavigationBar
+        title="Certifications"
+        accentColor="#fff200"
+        backgroundColor="rgba(0, 0, 0, 0.82)"
+        buttonTextColor="#1a1602"
+        onBack={clickf}
+      />
 
       <main className='main-body-ct'>
         <div className='ct-intro'>

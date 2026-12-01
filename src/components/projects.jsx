@@ -1,6 +1,6 @@
-import React from 'react'
 import './projects.css'
 import Footer from './footer'
+import NavigationBar from './navigationbar'
 import pr1 from '../assets/projects/pr1.png'
 import pr2 from '../assets/projects/pr2.png'
 import pr3 from '../assets/projects/pr3.png'
@@ -63,10 +63,13 @@ function Projects( {value, opv, setflag}) {
 
   return (
     <div className='projects'>
-      <div className="pr-heading">
-        <span>Projects</span>
-        <button className='btn' onClick={clickf}>back to home</button>
-      </div>
+      <NavigationBar
+        title="Projects"
+        accentColor="#ff4f4f"
+        backgroundColor="rgba(0, 0, 0, 0.82)"
+        buttonTextColor="#350505"
+        onBack={clickf}
+      />
 
       <main className='main-body-pr'>
         <div className='pr-intro'>

@@ -1,7 +1,6 @@
-import React from 'react'
 import './skills.css'
 import Footer from './footer'
-import { Navigate, useNavigate } from 'react-router-dom'
+import NavigationBar from './navigationbar'
 import oops from '../assets/oops.png'
 import teamwork from '../assets/teamwork.png'
 import dbms from '../assets/dbms.png'
@@ -67,8 +66,6 @@ const skillGroups = [
 
 function Skills({ value, opv, setflag }) {
 
-  const navigate = useNavigate()
-
   function clickf() {
     value('30em')
     return setTimeout(() => {
@@ -79,10 +76,13 @@ function Skills({ value, opv, setflag }) {
 
   return (
     <div className='skills-body'>
-      <div className='sk-heading'>
-        <span>Skills</span>
-        <button className='sk-btn' onClick={clickf}>back to home</button>
-      </div>
+      <NavigationBar
+        title="Skills"
+        accentColor="#9dff32"
+        backgroundColor="rgba(0, 0, 0, 0.82)"
+        buttonTextColor="#021a06"
+        onBack={clickf}
+      />
 
       <main className='main-body-sk'>
         <div className='sk-intro'>

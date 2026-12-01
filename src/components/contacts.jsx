@@ -1,9 +1,9 @@
-import React from 'react'
 import './contacts.css'
 import email from '../assets/email_logo.png'
 import location from '../assets/location.png'
 import github from '../assets/github-logo.png'
 import Footer from './footer'
+import NavigationBar from './navigationbar'
 function Contacts({ value, opv, setflag }) {
 
   function clickf() {
@@ -16,10 +16,13 @@ function Contacts({ value, opv, setflag }) {
 
   return (
     <div className='contact-body'>
-      <div className='contact-heading'>
-        <span>Contacts</span>
-        <button className='contact-btn' onClick={clickf}>back to home</button>
-      </div>
+      <NavigationBar
+        title="Contacts"
+        accentColor="#00aeff"
+        backgroundColor="rgba(0, 0, 0, 0.82)"
+        buttonTextColor="#02141a"
+        onBack={clickf}
+      />
 
       <main className='main-body-contact'>
         <div className='contact-intro'>
